@@ -25,7 +25,7 @@ And don't forget to configure dll overrides. Normally setting environment variab
 
 ## What to expect
 
-Now you can launch your program/game with DXMT. With the best wishes it runs flawlessly, but sometime we have to face another reality: it doesn't work.
+Now you can launch your program/game with DXMT. With the best wishes it runs flawlessly, but sometimes we have to face another reality: it doesn't work.
 
 Well, at this stage it is kinda expected since we don't even offer a release of DXMT, so what you are experiencing is truly a bleeding-edge technology (so it may cut you!). There is one thing you can do: let the developer acknowledged.
 
