@@ -19,3 +19,5 @@ DXMT requires access to [certain APIs](https://github.com/3Shain/dxmt/blob/main/
 
 CrossOver that based on Wine 8+ and compiled from the source should work with DXMT as well.
 
+Currently **only 64-bit** programs are supported.
+
