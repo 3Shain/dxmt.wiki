@@ -7,7 +7,7 @@ If you only get used to a GUI wrapper like CrossOver or Whisky, this guide is no
 
 You need the wine binary that fulfils [certain specifications](https://github.com/3Shain/dxmt/actions), A FOSS Crossover wine 24+ [built from the sources](https://media.codeweavers.com/pub/crossover/source/) is sufficient.
 
-If you want to build your own Wine (assuming you know how to do that), firstly make sure the Wine source version is no earlier than Wine 8. Then you need to expose all the API declared [here](https://github.com/3Shain/dxmt/blob/main/include/winemacdrv.h)) from Wine's `winemac.drv`  module, since by default these symbols are hidden.
+If you want to build your own Wine (assuming you know how to do that), firstly make sure the Wine source version is no earlier than Wine 8. Then you need to expose all the API declared [here](https://github.com/3Shain/dxmt/blob/main/include/winemacdrv.h) from Wine's `winemac.drv`  module, since by default these symbols are hidden.
 
 
 For DXMT dlls, you can grab one development artifact from [Github Actions](https://github.com/3Shain/dxmt/actions)
@@ -31,5 +31,5 @@ Well, at this stage it is kinda expected since we don't even offer a release of 
 
 > At the moment we don't make use of Github Issues for public issue reporting, as we consider it too easy to be abused.
 
-We have hosted a [Discord Server](https://discord.gg/9AAKEGWZ) where you can post your results & logs and help developer to triage and investigate them deeper.
+We have hosted a [Discord Server](https://discord.gg/9AAKEGWZ) where you can post your results & logs and help developer to triage and investigate them in depth.
 
