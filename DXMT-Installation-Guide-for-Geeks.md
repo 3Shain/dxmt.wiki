@@ -13,7 +13,7 @@ If you want to build your own Wine (assuming you know how to do that), firstly m
 For DXMT dlls, you can grab one development artifact from [Github Actions](https://github.com/3Shain/dxmt/actions)
 ## Moving/Replacing files
 
-- `winemetal.so` goes to `<wine>/lib/wine/x86_64-unix/winemetal.dll`
+- `winemetal.so` goes to `<wine>/lib/wine/x86_64-unix/winemetal.so`
 - `winemetal.dll` goes to `<wine>/lib/wine/x86_64-windows/winemetal.dll` and `<wineprefix>/drive_c/windows/system32/winemetal.dll`
 - `d3d11.dll` goes to `<wineprefix>/drive_c/windows/system32/d3d11.dll`
 - `dxgi.dll` goes to `<wineprefix>/drive_c/windows/system32/dxgi.dll`
