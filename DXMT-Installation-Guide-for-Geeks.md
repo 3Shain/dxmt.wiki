@@ -31,5 +31,5 @@ Well, at this stage it is kinda expected since we don't even offer a release of 
 
 > At the moment we don't make use of Github Issues for public issue reporting, as we consider it too easy to be abused.
 
-We have hosted a [Discord Server](https://discord.gg/9AAKEGWZ) where you can post your results & logs and help developer to triage and investigate them in depth.
+We have hosted a [Discord Server](https://discord.gg/zh4tKrs6K4) where you can post your results & logs and help developer to triage and investigate them in depth.
 
