@@ -25,7 +25,7 @@ Ensure these dlls are **NOT** set overrides `native,builtin`.
 
 To CrossOver 25+ users: you can replace the files in `/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/dxmt` with files from the Github Actions artifact. However __DO NOT__ open a support ticket to CodeWeavers if you have replaced these files.
 
-### If DXMT is built with `-Dwine_builtin_dll=false`
+### If DXMT is built with `-Dwine_builtin_dll=false` (the default)
 
 - `winemetal.so` goes to `<wine>/lib/wine/x86_64-unix/winemetal.so`
 - `winemetal.dll` goes to `<wine>/lib/wine/x86_64-windows/winemetal.dll` and `<wineprefix>/drive_c/windows/system32/winemetal.dll`
