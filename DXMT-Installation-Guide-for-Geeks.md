@@ -5,11 +5,13 @@
 If you only get used to a GUI wrapper like CrossOver or Whisky, this guide is not for you. Otherwise, keep reading.
 ## Grab essential files
 
-You need the wine binary that fulfils [certain specifications](https://github.com/3Shain/dxmt/actions), A FOSS Crossover wine 24+ [built from the sources](https://media.codeweavers.com/pub/crossover/source/) is sufficient.
+You need the wine binary that fulfils [certain specifications](https://github.com/3Shain/dxmt/actions), A FOSS CrossOver Wine 24+ [built from the sources](https://media.codeweavers.com/pub/crossover/source/) is sufficient.
 
 If you want to build your own Wine (assuming you know how to do that), firstly make sure the Wine source version is no earlier than Wine 8. Then you need to expose all the API declared [here](https://github.com/3Shain/dxmt/blob/main/include/winemacdrv.h) from Wine's `winemac.drv`  module, since by default these symbols are hidden.
 
 ## Moving/Replacing files
+
+How DXMT should be installed depends on how it is built.
 
 ### If DXMT is built with `-Dwine_builtin_dll=true` (including Github Actions artifact)
 
@@ -19,6 +21,10 @@ If you want to build your own Wine (assuming you know how to do that), firstly m
 - `dxgi.dll` goes to `<wine>/lib/wine/x86_64-windows/dxgi.dll`
 - (Optionally) `d3d10core.dll` goes to `<wine>/lib/wine/x86_64-windows/d3d10core.dll`
 
+Ensure these dlls are **NOT** set overrides `native,builtin`.
+
+To CrossOver 25+ users: you can replace the files in `/Applications/CrossOver.app/Contents/SharedSupport/CrossOver/lib/dxmt` with files from the Github Actions artifact. However __DO NOT__ open a support ticket to CodeWeavers if you have replaced these files.
+
 ### If DXMT is built with `-Dwine_builtin_dll=false`
 
 - `winemetal.so` goes to `<wine>/lib/wine/x86_64-unix/winemetal.so`
@@ -27,7 +33,7 @@ If you want to build your own Wine (assuming you know how to do that), firstly m
 - `dxgi.dll` goes to `<wineprefix>/drive_c/windows/system32/dxgi.dll`
 - (Optionally) `d3d10core.dll` goes to `<wineprefix>/drive_c/windows/system32/d3d10core.dll`
 
-And don't forget to configure dll overrides. Normally setting environment variable `WINEDLLOVERRIDES="dxgi,d3d11,d3d10core=n,b;"` should be enough, although you can also do that in `winecfg`.
+> And don't forget to configure dll overrides. Normally setting environment variable `WINEDLLOVERRIDES="dxgi,d3d11,d3d10core=n,b;"` should be enough, although you can also do that in `winecfg`.
 
 ## What to expect
 
