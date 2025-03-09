@@ -9,17 +9,23 @@ You need the wine binary that fulfils [certain specifications](https://github.co
 
 If you want to build your own Wine (assuming you know how to do that), firstly make sure the Wine source version is no earlier than Wine 8. Then you need to expose all the API declared [here](https://github.com/3Shain/dxmt/blob/main/include/winemacdrv.h) from Wine's `winemac.drv`  module, since by default these symbols are hidden.
 
-
-For DXMT dlls, you can grab one development artifact from [Github Actions](https://github.com/3Shain/dxmt/actions)
 ## Moving/Replacing files
+
+### If DXMT is built with `-Dwine_builtin_dll=true` (including Github Actions artifact)
+
+- `winemetal.so` goes to `<wine>/lib/wine/x86_64-unix/winemetal.so`
+- `winemetal.dll` goes to `<wine>/lib/wine/x86_64-windows/winemetal.dll` and `<wineprefix>/drive_c/windows/system32/winemetal.dll`
+- `d3d11.dll` goes to `<wine>/lib/wine/x86_64-windows/d3d11.dll`
+- `dxgi.dll` goes to `<wine>/lib/wine/x86_64-windows/dxgi.dll`
+- (Optionally) `d3d10core.dll` goes to `<wine>/lib/wine/x86_64-windows/d3d10core.dll`
+
+### If DXMT is built with `-Dwine_builtin_dll=false`
 
 - `winemetal.so` goes to `<wine>/lib/wine/x86_64-unix/winemetal.so`
 - `winemetal.dll` goes to `<wine>/lib/wine/x86_64-windows/winemetal.dll` and `<wineprefix>/drive_c/windows/system32/winemetal.dll`
 - `d3d11.dll` goes to `<wineprefix>/drive_c/windows/system32/d3d11.dll`
 - `dxgi.dll` goes to `<wineprefix>/drive_c/windows/system32/dxgi.dll`
 - (Optionally) `d3d10core.dll` goes to `<wineprefix>/drive_c/windows/system32/d3d10core.dll`
-
-All these dll files can be found in the artifact.
 
 And don't forget to configure dll overrides. Normally setting environment variable `WINEDLLOVERRIDES="dxgi,d3d11,d3d10core=n,b;"` should be enough, although you can also do that in `winecfg`.
 
