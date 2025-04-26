@@ -7,7 +7,7 @@ If you only get used to a GUI wrapper like CrossOver or Whisky, this guide is no
 
 You need the wine binary that fulfils certain specifications, A FOSS CrossOver Wine 24+ [built from the sources](https://media.codeweavers.com/pub/crossover/source/) is sufficient.
 
-If you want to build your own Wine (assuming you know how to do that), firstly make sure the Wine source version is no earlier than Wine 8. Then you need to expose all the API declared [here](https://github.com/3Shain/dxmt/blob/main/include/winemacdrv.h) from Wine's `winemac.drv`  module, since by default these symbols are hidden.
+If you want to build your own Wine (assuming you know how to do that), firstly make sure the Wine source version is no earlier than Wine 8. Then you need to expose all the API declared [here](https://github.com/3Shain/dxmt/blob/v0.41/include/winemacdrv.h) from Wine's `winemac.drv`  module, since by default these symbols are hidden.
 
 ## Moving/Replacing files
 
