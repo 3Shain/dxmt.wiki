@@ -1,4 +1,4 @@
-DXMT is a Metal-based translation layer for Direct3D 11 which allows running 3D applications on macOS using Wine.
+DXMT is a Metal-based translation layer for Direct3D 11 and 10, which allows running 3D applications on macOS using Wine.
 
 # User info
 
