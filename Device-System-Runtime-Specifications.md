@@ -12,7 +12,7 @@ All **Apple Silicon Macs** are supported.
 - AMD 6000-series (e.g. Radeon Pro W6800X, ...)
 - Intel UHD Graphics 630 _and_ Intel Iris Plus Graphics <sup>2</sup>
 
-<sup>1</sup> <sub>It won't be actively maintained （unless there are dedicated contributors) and is planned be removed from upstream once macOS 28 is released.</sub>
+<sup>1</sup> <sub>It won't be actively maintained （unless there are dedicated contributors) and is planned to be removed from upstream once macOS 28 is released.</sub>
 
 <sup>2</sup> <sub>Metal driver of Intel iGPU is known to be glitchy, don't expect it to provide good gaming experience.</sub>
 
