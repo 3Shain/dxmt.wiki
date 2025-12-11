@@ -1,4 +1,4 @@
-# Sytem
+# System
 
 
 The minimum requirement of OS version is **macOS 14 Sonoma**, and it's really recommended to use **macOS 15 Sequoia** for best experience.
