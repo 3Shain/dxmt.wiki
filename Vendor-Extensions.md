@@ -15,16 +15,7 @@ There is no extra system version requirements (i.e. should work on Sonoma+)
 
 ## Signature check workaround
 
+(If you are using CrossOver 26, this step is not required)
+
 Certain games may check the signature of `nvngx.dll` and reject unsigned dll. To workaround it, firstly find `nvngx_dlss.dll` near the game executable (or `Plugins` folder), then copy it next to the executable and name it to `nvngx.dll`.
 
-## Unreal Engine DLSS tweak
-
-Unreal Engine games may create motion vector of size larger than MetalFX would expect.
-
-Add following lines to `Engine.ini` (If you don't know where is it, search `<your game name> Engine.ini`. Normally it's somewhere in `%AppData%`).
-
-```ini
-[SystemSettings]
-r.NGX.DLSS.DilateMotionVectors=0
-
-```
