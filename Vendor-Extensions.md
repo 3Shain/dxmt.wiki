@@ -7,7 +7,7 @@ DXMT currently implements a subset of NVIDIA vendor extension, in file `nvapi64.
 
 Current implemented features:
 - HDR __*__
-- DLSS SuperResolution (translated to MetalFX Temporal Scaler)
+- DLSS SuperResolution (translated to MetalFX Temporal Scaler, **Apple Silicon** only)
 
 __*__: __NOT ALL GAMES REQUIRE__ vendor extension to enable HDR, especially if it's released recently and/or targets Windows 11.
 
